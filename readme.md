@@ -18,7 +18,7 @@
 
 Large language models excel in general reasoning but still struggle with physics problem solving, which requires strict physical constraints, consistency, and fine-grained error diagnosis. Existing discriminative Process Reward Models (PRMs) only output scalar scores or simple labels, lacking explainability and diagnostic ability for physical reasoning errors.
 
-<img src="./assets/case.png" alt="" style="width: 100%; max-width: 1000px; margin-top: 20px; margin-bottom: 10px;" id="case">
+<img src="./assets/case.png" alt="" style="width: 80%; max-width: 500px; margin-top: 20px; margin-bottom: 10px;" id="case">
 
 
 We propose **PhysPRM**, a generative process reward model tailored for physics problem solving. Instead of simple scoring, PhysPRM generates fine-grained natural language diagnoses, including step-level critiques, error types, and physical consistency judgments, while providing reliable confidence estimation.
